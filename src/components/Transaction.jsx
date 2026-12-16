@@ -1,5 +1,5 @@
 import React, { useContext } from 'react';
-import CloseIcon from '@material-ui/icons/Close';
+import CloseIcon from '@mui/icons-material/Close';
 
 
 // Import the Global State
